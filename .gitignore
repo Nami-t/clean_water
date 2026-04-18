@@ -1,45 +1,46 @@
-# Python
+# ── Python ─────────────────────────────────────────
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
 
-# Virtual env
+# ── Virtual environments ──────────────────────────
 venv/
 env/
 .venv/
 
-# Jupyter
+# ── Jupyter ───────────────────────────────────────
 .ipynb_checkpoints/
 
-# OS
+# ── OS files ──────────────────────────────────────
 .DS_Store
 Thumbs.db
 
-# Model artifacts (important)
-model/*.pkl
-model/*.joblib
-
-# Outputs (plots, logs)
-outputs/*.png
-outputs/*.csv
-
-# IDE
+# ── IDE ───────────────────────────────────────────
 .vscode/
 .idea/
 
-# Logs
+# ── Logs ──────────────────────────────────────────
 *.log
 
-# TensorBoard logs
+# ── Model artifacts ───────────────────────────────
+model/*.pkl
+model/*.joblib
+
+# ── Outputs (plots, reports, temp results) ────────
+outputs/
+!outputs/.gitkeep   # optional: keep folder structure
+
+# ── Data (decide based on project size) ───────────
+data/*.csv
+
+# ── ML / DL specific ──────────────────────────────
+catboost_info/
 *.tfevents*
 
-# Tab-separated files
+# ── Data formats ──────────────────────────────────
 *.tsv
 
-# Ignore only unwanted JSON
+# ── JSON handling (controlled) ────────────────────
 outputs/*.json
 logs/*.json
-
-# Keep important JSON
 !model/meta.json
