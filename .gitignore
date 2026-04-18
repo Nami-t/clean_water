@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model artifacts (important)
+model/*.pkl
+model/*.joblib
+
+# Outputs (plots, logs)
+outputs/*.png
+outputs/*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# TensorBoard logs
+*.tfevents*
+
+# Tab-separated files
+*.tsv
+
+# Ignore only unwanted JSON
+outputs/*.json
+logs/*.json
+
+# Keep important JSON
+!model/meta.json

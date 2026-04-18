@@ -1,0 +1,23 @@
+{
+  "best_model": "StackingClassifier",
+  "auc": 0.897724609375,
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity",
+    "WQI",
+    "ph_safe",
+    "chloramine_x_ph",
+    "log_Solids",
+    "log_Turbidity",
+    "hardness_per_tds",
+    "thm_sulfate_ratio",
+    "cond_tds_ratio"
+  ]
+}
